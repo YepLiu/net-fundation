@@ -11,9 +11,9 @@ baseline/                  # Baseline models
 
 fine_tuning/               # Fine-tuning scripts
 ├── ft_bert.py             # Fine-tune pretrained BERT
-├── ft_bert_tta.py         # Fine-tune BERT with Test-Time Augmentation (TTA)
+├── ft_bert_tta.py         # Fine-tune BERT with Test-To-Accuracy (TTA) record
 ├── ft_mamba.py            # Fine-tune pretrained Mamba
-└── ft_mamba_tta.py        # Fine-tune Mamba with TTA
+└── ft_mamba_tta.py        # Fine-tune Mamba with TTA record
 
 predictions/               # Saved predictions
 
